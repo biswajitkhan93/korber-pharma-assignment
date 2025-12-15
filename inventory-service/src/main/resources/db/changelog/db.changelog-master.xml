@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog 
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.liquibase.org/xml/ns/dbchangelog
+          http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+
+    <!-- Table creation -->
+    <include file="classpath:db/changelog/changelog-001-create-tables.xml"/>
+
+
+    <!-- CSV Data Loading -->
+    <include file="classpath:db/changelog/changelog-002-load-data.xml"/>
+
+</databaseChangeLog>
